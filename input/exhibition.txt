@@ -1,0 +1,8 @@
+grid 5 5
+warehose_start 3 2
+robot_start 3 1
+max_depth 5
+PAVILION P1 Rose 4 2 Red:2 Pink:1 White:1
+PAVILION P2 Tulip 3 4 Red:3 Yellow:1
+PAVILION P3 Orchid 5 4 Purple:2 Pink:1
+PAVILION P4 JolietRose 2 5 Gold:2 LightPink:2
